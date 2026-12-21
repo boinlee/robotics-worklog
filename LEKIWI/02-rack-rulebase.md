@@ -1,12 +1,13 @@
-# 랙 적재 룰베이스·저장 자세 앱·ArUco
+# 티칭 자세 재생과 ArUco 비교
 
-[**LEKIWI에서 이 문서 열기**](https://github.com/boinlee/LEKIWI/blob/main/docs/02-rack-rulebase.md)
+[전체 목록](../README.md) · [LEKIWI 안내](README.md) · [영상과 코드](../LINKS.md) · [원본 저장소](https://github.com/boinlee/LEKIWI)
 
-프로젝트 기록을 [LEKIWI 독립 저장소](https://github.com/boinlee/LEKIWI)로 옮겼습니다. 아래에서 주제별 자료를 바로 볼 수 있습니다.
+기록한 팔 자세의 관절 순서와 단위를 확인하고, 마커 쌍의 중심과 간격을 기준 영상과 비교합니다. 영상 차이를 실제 거리로 바로 환산하지 않습니다.
 
-- [전체 작업 이력](https://github.com/boinlee/LEKIWI/blob/main/TIMELINE.md)
-- [코드·영상과 장면별 시작 시각](https://github.com/boinlee/LEKIWI/blob/main/LINKS.md)
-- [시뮬레이션 코드와 동작 데이터](https://github.com/boinlee/LEKIWI/tree/main/simulation)
-- [시험 결과](https://github.com/boinlee/LEKIWI/tree/main/results)
+## 관련 코드
 
-[전체 프로젝트 목차](../README.md)
+- [자세 재생](https://github.com/boinlee/LEKIWI/blob/main/control/replay.py) · control/replay.py
+- [마커 검출](https://github.com/boinlee/LEKIWI/blob/main/control/station_reference.py) · control/station_reference.py
+- [범위와 단위 테스트](https://github.com/boinlee/LEKIWI/blob/main/control/test_arm.py) · control/test_arm.py
+
+[상세 기록 열기](https://github.com/boinlee/LEKIWI/blob/main/docs/02-rack-rulebase.md) · [시뮬레이션 영상 구간표](README.md#영상-구간표)

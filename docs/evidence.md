@@ -1,46 +1,37 @@
-# 근거·공개 자료·검증 기준
+# 검증 범위와 재현 방법
 
-[전체 목록](../README.md)
+[전체 목록](../README.md) · [코드와 영상](../LINKS.md) · [진행 기록](../TIMELINE.md)
 
-## 조사 범위
+## 2026년 12월 21일 오프라인 검사
 
-2026-12-21 이 PC에서 확인 가능한 Codex 기존 대화 17개, Claude 세션 파일 11개 및 프로젝트 문서를 대조했습니다. 세션 파일은 분기·중복 문맥을 포함할 수 있으며 11개가 모두 독립된 작업이라는 의미는 아닙니다. 자동화되지 않은 모든 컴퓨터 사용 이력을 복원한 목록은 아닙니다.
+| 프로젝트 | 코드 시험 | 시뮬레이션 동작 검사 |
+| --- | --- | --- |
+| [LEKIWI](https://github.com/boinlee/LEKIWI) | [팔 제어 6건](https://github.com/boinlee/LEKIWI/blob/main/control/test_arm.py) · [검출과 추적 10건](https://github.com/boinlee/LEKIWI/tree/main/training/bbox) · [YOLO-ACT 5건](https://github.com/boinlee/LEKIWI/blob/main/training/yolo_act/test_spatial.py) 통과 | [1,260프레임 · 52.5초](https://github.com/boinlee/LEKIWI/blob/main/simulation/check_motion.py) |
+| [XLEROBOT](https://github.com/boinlee/XLEROBOT) | [토크 해제 5건](https://github.com/boinlee/XLEROBOT/blob/main/control/test_torque_shutdown.py) · [자세 복귀 9건](https://github.com/boinlee/XLEROBOT/blob/main/control/recording/test_return_pose.py) · [학습 특징 3건](https://github.com/boinlee/XLEROBOT/blob/main/training/test_features.py) 통과 | [2,136프레임 · 89초](https://github.com/boinlee/XLEROBOT/blob/main/simulation/check_motion.py) |
 
-## 사용한 주요 로컬 근거
+XLEROBOT은 임시 데이터로 12축 상태·행동과 H.264 영상을 저장하고 수집을 재개한 뒤 다시 읽는 [에피소드 자가 검사](https://github.com/boinlee/XLEROBOT/blob/main/control/record_episodes.py)도 통과했습니다. 위 검사에서는 모터를 구동하거나 모델을 새로 학습하지 않았습니다.
 
-원본 파일명만 기록하며 개인 홈 경로·장치 식별자·네트워크·키·대화 원문을 공개하지 않습니다.
+## 장비 없이 동작 검사하기
 
-| 근거 자료 | 사용한 내용 |
-| --- | --- |
-| `teleoperation_history_2026-10-23.md` | 실물 리더 2대→시뮬 양팔, 매핑·보정과 미검증 항목 |
-| 룰베이스 `변경사항_및_운영인계_20261127.txt` | 자세 편집·ArUco·보정 비교·3층 10단계 시험 |
-| `SESSION_END_20261209.md`, `HANDOFF_20261209.md` | 3보드 운영·텔레옵 실패 진단·백업 |
-| `live_trial_20261217.md` | 네 가지 양팔 실기 실행과 종료·물체 처리 판정 범위 |
-| `01_제어센터_변경_이력.md` | ACT 서비스·AP·카메라·제어권·분리수거 보조 로직 |
-| `IsaacSim_Ready_20261220/README_KO.md` | 최종 두 시나리오·코드 구성·시각화 한계 |
-| `xlerobot_windows_20261220/검증결과.md` | 이관 규모·5개 체크포인트 추론·대상 PC 미검증 |
-| `act_ubuntu_20261221/적용결과.md` | 새 실행기 적용·7개 자동 시험·기록 영상 추론 |
-| Point-to-Tidy 제출 문서·공개 README | 비전 앱·데이터 분할·학습·직접 제어 연동 범위 |
-| AI 온캠퍼스 `PROGRESS.md` | YOLO 실험 완료와 남은 최종 test |
-| 계절 변환 `README.md` | LoRA 실험·데이터 정제·버전별 진행 |
-| 최신 통합 시연 대화 | 로봇 적용·17단계 모의 검증·전체 실물 미실행 |
+두 저장소에서 같은 명령을 사용합니다. 확인할 프로젝트를 내려받고 해당 저장소의 최상위 폴더에서 Python 3.10 이상으로 실행하세요.
 
-## 확인 방식
+~~~bash
+python3 simulation/check_motion.py
+~~~
 
-1. **실물 시험**: 실제 동작 실행과 피드백·사용자 관찰이 남은 경우. 물체 처리 판정이 없으면 실행 성공과 작업 성공을 구분합니다.
-2. **오프라인 추론**: 저장 영상·관절값에서 실제 가중치가 출력한 결과. 실물 성공률을 뜻하지 않습니다.
-3. **모의 시험**: 하드웨어 없이 상태 전이·오류·중단 흐름을 검사한 결과.
-4. **관절 참고 재생**: 실기 JSON을 모델 각도로 환산한 시각화. 미기록 축과 영점·방향의 한계가 있습니다.
-5. **애니메이션**: 시간 기반으로 주행·파지·정리 장면을 재현. 실제 센서·접촉·자율주행·정책의 통합 성공 증거가 아닙니다.
+- **LEKIWI**는 운반 중 팔 자세와 집게 벌림, 적재 전 베이스 정지를 검사합니다. [실행 안내](https://github.com/boinlee/LEKIWI/blob/main/simulation/README.md) · [장면 검사 결과](https://github.com/boinlee/LEKIWI/blob/main/results/experiment_verification.json)
+- **XLEROBOT**은 양쪽 집게 위치 정보, 정리 대상의 이동과 마지막 복귀 지점을 확인합니다. [실행 안내](https://github.com/boinlee/XLEROBOT/blob/main/simulation/README.md) · [장면 생성 결과](https://github.com/boinlee/XLEROBOT/blob/main/results/build_report.json)
 
-과거 문서에 남은 상태를 현재 완료 상태로 바꾸지 않았습니다. 출처 문서가 과거 계획과 최신 결과를 함께 담으면 최신 확인 결과를 우선하고 제한을 함께 표시했습니다.
+동작 검사는 저장된 궤적만 사용합니다. Isaac Sim에서 전체 장면을 다시 재생하려면 별도 장면 파일과 호환되는 실행 환경이 필요합니다.
 
-## 링크 확인
+[LEKIWI 검증 자료](https://github.com/boinlee/LEKIWI/blob/main/results/README.md) · [XLEROBOT 검증 자료](https://github.com/boinlee/XLEROBOT/blob/main/results/README.md)
 
-- GitHub API에서 계정·저장소 공개 여부와 공개 파일 목록 확인.
-- Google Drive 커넥터에서 최종 영상·실행 코드 ZIP·영상 ZIP의 제목, MIME 유형, `anyone` 권한 확인.
-- 모델 이관 두 폴더는 비공개임을 확인해 ‘접근 권한 필요’ 표시.
-- 기존 Drive 공유 권한과 비공개 GitHub 저장소 공개 여부는 변경하지 않음.
-- 다운로드 가능한 모든 코드·모델·영상을 재실행하거나 모든 브라우저 환경의 재생을 시험한 것은 아님.
+## 실물 기록을 해석하는 기준
 
-외부 원본은 출처 링크로 연결했고, 공개된 개인 프로젝트와 로컬 수정본을 구분했습니다. 새 저장소는 원본 프로젝트의 라이선스나 저작권을 대체하지 않습니다.
+| 자료 | 확인할 수 있는 것 | 추가 검증이 필요한 것 |
+| --- | --- | --- |
+| [LEKIWI 실물 기록](https://github.com/boinlee/LEKIWI/blob/main/docs/05-field-tests.md) | 자세 재생과 마커 인식 | 하중을 유지하며 주행하고 선반에 안착하는 전체 과정 |
+| [XLEROBOT 실물 기록](https://github.com/boinlee/XLEROBOT/blob/main/docs/04-validation-demo.md) | 네 가지 개별 양팔 작업 | 이동과 팔 작업을 연결한 연속 동작 |
+| [단일 팔 좌표 실험](https://github.com/boinlee/LEKIWI/blob/main/docs/experiments.md) · [양팔 입력 비교](https://github.com/boinlee/XLEROBOT/blob/main/docs/06-models.md) | 기록된 관측에 대한 모델의 출력과 입력 구성 | 실제 환경에서의 반복 성공률 |
+
+실제 구동 전에는 [LEKIWI 설정](https://github.com/boinlee/LEKIWI/blob/main/control/README.md) 또는 [XLEROBOT 설정](https://github.com/boinlee/XLEROBOT/blob/main/control/README.md)에 따라 로봇의 관절 단위, 보정, 이동 범위와 비상정지 수단을 확인하세요. 공개용으로 수정한 제어 코드는 실물에서 다시 검증하지 않았습니다.

@@ -1,12 +1,13 @@
-# 연결·자율주행·물류 자동화 교육
+# 연결과 ROS 2 이동
 
-[**LEKIWI에서 이 문서 열기**](https://github.com/boinlee/LEKIWI/blob/main/docs/01-connection-navigation.md)
+[전체 목록](../README.md) · [LEKIWI 안내](README.md) · [영상과 코드](../LINKS.md) · [원본 저장소](https://github.com/boinlee/LEKIWI)
 
-프로젝트 기록을 [LEKIWI 독립 저장소](https://github.com/boinlee/LEKIWI)로 옮겼습니다. 아래에서 주제별 자료를 바로 볼 수 있습니다.
+카메라와 관절 상태를 함께 확인한 뒤 지도 작성, 위치 추정, 목표 이동과 마커 비교를 나눠 점검합니다. 주행 지도와 목표 좌표는 현장별로 설정합니다.
 
-- [전체 작업 이력](https://github.com/boinlee/LEKIWI/blob/main/TIMELINE.md)
-- [코드·영상과 장면별 시작 시각](https://github.com/boinlee/LEKIWI/blob/main/LINKS.md)
-- [시뮬레이션 코드와 동작 데이터](https://github.com/boinlee/LEKIWI/tree/main/simulation)
-- [시험 결과](https://github.com/boinlee/LEKIWI/tree/main/results)
+## 관련 코드
 
-[전체 프로젝트 목차](../README.md)
+- [상태 수신과 제한](https://github.com/boinlee/LEKIWI/blob/main/control/arm.py) · control/arm.py
+- [마커 비교](https://github.com/boinlee/LEKIWI/blob/main/control/station_reference.py) · control/station_reference.py
+- [팔 제어 준비](https://github.com/boinlee/LEKIWI/blob/main/control/README.md) · control/README.md
+
+[상세 기록 열기](https://github.com/boinlee/LEKIWI/blob/main/docs/01-connection-navigation.md) · [시뮬레이션 영상 구간표](README.md#영상-구간표)

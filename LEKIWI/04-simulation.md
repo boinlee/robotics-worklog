@@ -1,12 +1,14 @@
-# Isaac Sim — 바닥 트레이에서 단층 랙까지
+# Isaac Sim 물류 시나리오
 
-[**LEKIWI에서 이 문서 열기**](https://github.com/boinlee/LEKIWI/blob/main/docs/04-simulation.md)
+[전체 목록](../README.md) · [LEKIWI 안내](README.md) · [영상과 코드](../LINKS.md) · [원본 저장소](https://github.com/boinlee/LEKIWI)
 
-프로젝트 기록을 [LEKIWI 독립 저장소](https://github.com/boinlee/LEKIWI)로 옮겼습니다. 아래에서 주제별 자료를 바로 볼 수 있습니다.
+상자 담기부터 트레이 파지, 회전과 주행, 정렬, 랙 적재까지 6개 장면으로 구성했습니다. 검사기는 운반 중 팔 자세와 적재 전 베이스 정지 여부를 확인합니다.
 
-- [전체 작업 이력](https://github.com/boinlee/LEKIWI/blob/main/TIMELINE.md)
-- [코드·영상과 장면별 시작 시각](https://github.com/boinlee/LEKIWI/blob/main/LINKS.md)
-- [시뮬레이션 코드와 동작 데이터](https://github.com/boinlee/LEKIWI/tree/main/simulation)
-- [시험 결과](https://github.com/boinlee/LEKIWI/tree/main/results)
+## 관련 코드
 
-[전체 프로젝트 목차](../README.md)
+- [장면 생성](https://github.com/boinlee/LEKIWI/blob/main/simulation/lekiwi_measured/build_experiment.py) · simulation/lekiwi_measured/build_experiment.py
+- [하부 홈 파지](https://github.com/boinlee/LEKIWI/blob/main/simulation/lekiwi_measured/grasp_ik.py) · simulation/lekiwi_measured/grasp_ik.py
+- [재생](https://github.com/boinlee/LEKIWI/blob/main/simulation/scenario.py) · simulation/scenario.py
+- [동작 검사](https://github.com/boinlee/LEKIWI/blob/main/simulation/check_motion.py) · simulation/check_motion.py
+
+[상세 기록 열기](https://github.com/boinlee/LEKIWI/blob/main/docs/04-simulation.md) · [시뮬레이션 영상 구간표](README.md#영상-구간표)

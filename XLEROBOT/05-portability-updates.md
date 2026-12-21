@@ -1,12 +1,13 @@
-# 실행 환경 이관·2026-12-21 Ubuntu 적용
+# 새 환경에서 실행 전 점검
 
-[**XLEROBOT에서 이 문서 열기**](https://github.com/boinlee/XLEROBOT/blob/main/docs/05-portability-updates.md)
+[전체 목록](../README.md) · [XLEROBOT 안내](README.md) · [영상과 코드](../LINKS.md) · [원본 저장소](https://github.com/boinlee/XLEROBOT)
 
-프로젝트 기록을 [XLEROBOT 독립 저장소](https://github.com/boinlee/XLEROBOT)로 옮겼습니다. 아래에서 주제별 자료를 바로 볼 수 있습니다.
+기록 프레임으로 관절 순서와 특징 차원을 확인한 뒤 장비별 보정과 카메라를 점검합니다. 실제 구동 전에는 관측과 중단 경로부터 확인합니다.
 
-- [전체 작업 이력](https://github.com/boinlee/XLEROBOT/blob/main/TIMELINE.md)
-- [코드·영상과 장면별 시작 시각](https://github.com/boinlee/XLEROBOT/blob/main/LINKS.md)
-- [시뮬레이션 코드와 동작 데이터](https://github.com/boinlee/XLEROBOT/tree/main/simulation)
-- [시험 결과](https://github.com/boinlee/XLEROBOT/tree/main/results)
+## 관련 코드
 
-[전체 프로젝트 목차](../README.md)
+- [기록 데이터 추론](https://github.com/boinlee/XLEROBOT/blob/main/training/infer_recorded_act.py) · training/infer_recorded_act.py
+- [실시간 예측](https://github.com/boinlee/XLEROBOT/blob/main/control/infer_live_table.py) · control/infer_live_table.py
+- [장비 설정 안내](https://github.com/boinlee/XLEROBOT/blob/main/control/README.md) · control/README.md
+
+[상세 기록 열기](https://github.com/boinlee/XLEROBOT/blob/main/docs/05-portability-updates.md) · [시뮬레이션 영상 구간표](README.md#영상-구간표)

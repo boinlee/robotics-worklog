@@ -1,38 +1,24 @@
-# 관련 비전·발표·환경 작업
+# 관련 비전 실험과 발표 자료
 
-[전체 목록](../README.md)
+[전체 목록](../README.md) · [영상 모음](../LINKS.md)
 
-LEKIWI·XLEROBOT 작업과 함께 이 컴퓨터에서 진행한 항목입니다. 두 로봇 프로젝트의 성과로 합산하지 않고 별도로 기록합니다.
+## Point-to-Tidy
 
-## 계절 변환 LoRA·SeasonTrip
+손짓과 음성으로 상자와 트레이를 선택하고 작업 순서를 정하는 앱입니다. YOLO11n으로 상자와 트레이 두 종류를 검출하도록 학습했습니다. 같은 에피소드의 프레임이 훈련과 검증에 동시에 들어가지 않도록 나눴습니다.
 
-- Yosemite 여름↔겨울 양방향 변환, Stable Diffusion 1.5·ControlNet Canny·LoRA 실험.
-- v1 이후 설정·캡션·해상도·대조 프롬프트·학습 데이터 정제 개선.
-- 데이터 중복·분할 누출 검사, 고정 평가셋·CLIP 기반 지표·블라인드 비교 자료.
-- v4~v10 결과 문서와 별도 10가지 파인튜닝 레시피 비교 구성.
-- Depth Anything V2 기반 깊이와 카메라 움직임을 활용한 2.5D 사진 표현, 새 이미지 입력과 왜곡 개선 작업.
+| 단계 | 공개 자료 |
+| --- | --- |
+| 지시 인식 | [손짓](https://github.com/boinlee/point-to-tidy/blob/main/gesture.py) · [음성](https://github.com/boinlee/point-to-tidy/blob/main/voice.py) · [입력 처리](https://github.com/boinlee/point-to-tidy/blob/main/point_tidy.py) |
+| 물체 검출 | [학습과 검증](https://github.com/boinlee/point-to-tidy/tree/main/training) · [검출기 학습 코드](https://github.com/boinlee/point-to-tidy/blob/main/training/original/train_detector.py) |
+| 작업 순서 | [순서 편집](https://github.com/boinlee/point-to-tidy/blob/main/order_plan.py) · [화면 구성](https://github.com/boinlee/point-to-tidy/blob/main/app_view.py) |
+| 촬영본 분석 | [영상 처리](https://github.com/boinlee/point-to-tidy/tree/main/video_processing) · [손짓과 음성 인식](https://github.com/boinlee/point-to-tidy/blob/main/video_processing/recognize_multimodal.py) |
+| 결과 | [55초 대표 영상](https://github.com/boinlee/point-to-tidy/blob/main/demo/demo_instruction_app_robot.mp4) · [장면별 공개 영상](../LINKS.md#point-to-tidy) |
 
-저장소 공개 여부를 확인한 결과 관련 개인 저장소는 비공개였습니다. 이번 작업에서 해당 저장소의 공개 전환이나 비공개 영상 업로드는 수행하지 않았습니다.
+앱에서 순서를 저장하는 단계와 실제 로봇에 명령을 전달하는 단계는 구분합니다. [카메라 처리 설명](https://github.com/boinlee/point-to-tidy/blob/main/CAMERA_STUDIO.md)에서 구현 범위를 확인할 수 있습니다.
 
-## AI 온캠퍼스 YOLO 실험
+## 별도 실험
 
-- YOLO11m·YOLO26m 기본선, Mosaic·scale·학습률 비교.
-- 클래스별 confidence 튜닝, SAHI·NMS-free·TTA 및 조합 평가.
-- 가중치·학습 로그·사진 단위 평가·비교 보고서 정리.
-- 확인한 10월 21일 진행 문서에서 계획·추가 실험은 완료, 최종 test 채점은 남아 있었습니다.
-
-이 프로젝트의 10월 데이터 실험과 Point-to-Tidy 박스 검출 학습은 별개의 데이터·평가입니다. 공개 코드·영상 URL은 확인되지 않았습니다.
-
-## 발표·보고 자료
-
-- 학교 PPT 템플릿 기반 결과보고서·발표 초안.
-- 무음 자막 애니메이션 시연 영상·녹음용 대본·수정 가능한 자막.
-- 로봇 진행 이력·오류·미검증 항목을 포함한 Markdown·HTML·Notion 가져오기 자료.
-- 주간 작업보고서, 저장 자세 문서, 운영 인계 문서와 배포 ZIP.
-- [공개 로봇 시각화 자료 인덱스](https://drive.google.com/file/d/14lJP1NP_dCB9w-iOk31Unkj9DvXR3lVS/view).
-
-## 환경 관리
-
-- 디스크 사용량 확인·불필요 자료 정리·정리 보고서 보관.
-- 코드·모델·보정·오류 로그 백업과 전달 패키지 무결성 검사.
-- Tailscale 설치·로그인·계정 전환 시도. 확인된 대화 종료 시 계정 전환은 관리자 권한 문제로 완료되지 않았습니다.
+- **계절 변환과 2.5D 표현** — LoRA와 ControlNet을 사용해 계절 변환을 비교하고 깊이 추정 결과로 정지 이미지에 카메라 움직임을 적용했습니다.
+- **객체 검출 비교** — YOLO 계열의 학습 설정과 클래스별 임계값, 분할 추론과 후처리에 따른 차이를 비교했습니다. Point-to-Tidy의 박스 검출과 별도의 실험입니다.
+- **발표와 기록** — 자막과 작업별 영상 구간을 정리하고 실물 시험과 시뮬레이션에서 각각 확인한 내용을 구분했습니다. [두 로봇의 공개 영상과 코드](../LINKS.md)에서 볼 수 있습니다.
+- **환경 관리** — 학습 데이터·모델 백업과 실행 환경 점검 절차를 정리했습니다. [다른 환경에서 확인할 항목](../XLEROBOT/05-portability-updates.md)을 참고하세요.

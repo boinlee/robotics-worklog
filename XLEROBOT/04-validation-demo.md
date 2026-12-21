@@ -1,12 +1,13 @@
-# 실물 시험·통합 시연의 검증 범위
+# 실물 시험과 통합 시나리오
 
-[**XLEROBOT에서 이 문서 열기**](https://github.com/boinlee/XLEROBOT/blob/main/docs/04-validation-demo.md)
+[전체 목록](../README.md) · [XLEROBOT 안내](README.md) · [영상과 코드](../LINKS.md) · [원본 저장소](https://github.com/boinlee/XLEROBOT)
 
-프로젝트 기록을 [XLEROBOT 독립 저장소](https://github.com/boinlee/XLEROBOT)로 옮겼습니다. 아래에서 주제별 자료를 바로 볼 수 있습니다.
+양팔 작업은 개별 실물 시험을 거쳤습니다. 물체에 가려진 얼룩과 닦인 얼룩을 구분하고, 작업 종료 시 제어가 해제됐는지 별도로 확인합니다.
 
-- [전체 작업 이력](https://github.com/boinlee/XLEROBOT/blob/main/TIMELINE.md)
-- [코드·영상과 장면별 시작 시각](https://github.com/boinlee/XLEROBOT/blob/main/LINKS.md)
-- [시뮬레이션 코드와 동작 데이터](https://github.com/boinlee/XLEROBOT/tree/main/simulation)
-- [시험 결과](https://github.com/boinlee/XLEROBOT/tree/main/results)
+## 관련 코드
 
-[전체 프로젝트 목차](../README.md)
+- [닦기 판정](https://github.com/boinlee/XLEROBOT/blob/main/control/stain_completion.py) · control/stain_completion.py
+- [분리수거](https://github.com/boinlee/XLEROBOT/blob/main/control/table_sort_control.py) · control/table_sort_control.py
+- [종료 테스트](https://github.com/boinlee/XLEROBOT/blob/main/control/test_torque_shutdown.py) · control/test_torque_shutdown.py
+
+[상세 기록 열기](https://github.com/boinlee/XLEROBOT/blob/main/docs/04-validation-demo.md) · [시뮬레이션 영상 구간표](README.md#영상-구간표)

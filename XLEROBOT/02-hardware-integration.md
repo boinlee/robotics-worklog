@@ -1,12 +1,14 @@
-# 양팔·베이스·보정·부팅 환경 통합
+# 양팔과 독립 베이스 보드
 
-[**XLEROBOT에서 이 문서 열기**](https://github.com/boinlee/XLEROBOT/blob/main/docs/02-hardware-integration.md)
+[전체 목록](../README.md) · [XLEROBOT 안내](README.md) · [영상과 코드](../LINKS.md) · [원본 저장소](https://github.com/boinlee/XLEROBOT)
 
-프로젝트 기록을 [XLEROBOT 독립 저장소](https://github.com/boinlee/XLEROBOT)로 옮겼습니다. 아래에서 주제별 자료를 바로 볼 수 있습니다.
+양팔과 이동 베이스에 각각 보드를 사용합니다. 장치 중복, 모터 응답, 관절 보정 범위와 종료 뒤 토크 해제 여부를 확인합니다.
 
-- [전체 작업 이력](https://github.com/boinlee/XLEROBOT/blob/main/TIMELINE.md)
-- [코드·영상과 장면별 시작 시각](https://github.com/boinlee/XLEROBOT/blob/main/LINKS.md)
-- [시뮬레이션 코드와 동작 데이터](https://github.com/boinlee/XLEROBOT/tree/main/simulation)
-- [시험 결과](https://github.com/boinlee/XLEROBOT/tree/main/results)
+## 관련 코드
 
-[전체 프로젝트 목차](../README.md)
+- [구성 검사](https://github.com/boinlee/XLEROBOT/blob/main/control/configuration.py) · control/configuration.py
+- [포트 잠금](https://github.com/boinlee/XLEROBOT/blob/main/control/device_guard.py) · control/device_guard.py
+- [로봇 측 제어](https://github.com/boinlee/XLEROBOT/blob/main/control/arm_teleop_host.py) · control/arm_teleop_host.py
+- [토크 해제](https://github.com/boinlee/XLEROBOT/blob/main/control/torque_shutdown.py) · control/torque_shutdown.py
+
+[상세 기록 열기](https://github.com/boinlee/XLEROBOT/blob/main/docs/02-hardware-integration.md) · [시뮬레이션 영상 구간표](README.md#영상-구간표)

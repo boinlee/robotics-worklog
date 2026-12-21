@@ -1,29 +1,30 @@
 # 진행 기록
 
-[전체 목록](README.md)
+[전체 목록](README.md) · [코드와 영상](LINKS.md) · [검증 방법](docs/evidence.md)
 
-| 날짜 | 구분 | 진행 내용 | 확인 범위 |
-| --- | --- | --- | --- |
-| 2026-10-19~21 | 관련 비전 | YOLO 기본선·학습 설정·후처리 비교 | 학습·검증 실험; 최종 test 평가는 진행 문서상 남음 |
-| 2026-10-23 | XLEROBOT | 6모터 양팔 모델·실물 리더 브리지·매핑·보정 | 시뮬 팔 추종; 실물 파지 검증 아님 |
-| 2026-10-28 | XLEROBOT | 텔레오퍼레이션 기록 문서화 | 코드·대화·로그 근거 정리 |
-| 2026-11월 | LEKIWI | 연결·카메라·보정, ACT·SmolVLA·YOLO 결합 자료 | 작업별 검증 범위 상이 |
-| 2026-11-18~19 | LEKIWI | 랙 층별 자세와 룰베이스 앱 정리 | 저장 자세·앱 준비 |
-| 2026-11-26 | LEKIWI | 랙 3층 10단계 실물 실행 1회 | 단계별 도착; 최대 단계 도착 오차 2.55도 |
-| 2026-11-27 | LEKIWI | 티칭·복원·보정 검사·ArUco·영상 기준 앱 개선 | 모의 시험·실제 영상·상태 읽기; 새 자동 정렬 미검증 |
-| 2026-12-06~09 | 관련 비전 | 계절 변환 LoRA·2.5D·Point-to-Tidy | 학습·시연·제출 자료 |
-| 2026-12-08~09 | XLEROBOT | 양팔/베이스 통합·3보드 운영·텔레옵·백업 | 최종 SD 이미지 타 카드 부팅 검증은 미확인 |
-| 2026-12-10 | XLEROBOT | 손목·팔 응답 진단과 에피소드 수집 환경 | 보정·기록 실행 점검 |
-| 2026-12-12 | 공통 | 소개 애니메이션·HTML·MD·Notion·발표 초안 | 시각화·전달 자료 |
-| 2026-12-13 | 환경 | 파일 정리와 정리 결과 보고 | 로컬 관리 기록 |
-| 2026-12-14~16 | XLEROBOT | ACT 작업과 로컬·모바일 제어센터 연동 | 기록 영상 추론·무동작 핸드셰이크 등 |
-| 2026-12-17 | XLEROBOT | 4개 작업 실물 시험과 통신·종료 처리 보완 | [작업별 결과](https://github.com/boinlee/XLEROBOT/blob/main/docs/04-validation-demo.md) |
-| 2026-12-17~20 | 공통 | 실측 환경 시나리오·고화질 영상·실행 패키지 | 시간 기반 애니메이션·참고 재생 |
-| 2026-12-19 | XLEROBOT | 터미널 추론·트레이 흔들림·실행 허용오차 점검 | 로컬 진단 대화 기록 |
-| 2026-12-20 | XLEROBOT | Windows·Ubuntu 이관, 5개 모델 검사 | 저장 프레임 추론; 대상 PC 실물은 미검증 |
-| 2026-12-20 | LEKIWI | 실물 영상 기준 트레이 파지 v4 수정 | 애니메이션 자세 수정 |
-| 2026-12-21 | XLEROBOT | Ubuntu ACT 배포본 연결·회귀 시험 | 자동 시험 7건·저장 영상 GPU 추론 |
-| 2026-12-21까지 최신 대화 | XLEROBOT | 주행·정렬·팔 통합 시연 모드 적용 | 17단계 모의 검증; 전체 실물 시연 미실행 |
-| 2026-12-21 | 공통 | 공개 작업 기록 저장소 작성 | 기존 기록과 확인된 코드·영상 링크 연결 |
+## 2026년 10월과 11월
 
-날짜가 없는 개별 항목은 해당 구간의 자료에서 확인한 내용입니다. 최신 대화 제목이 처음 요청과 달라도 최종 확인된 작업 내용을 기준으로 정리했습니다.
+| 기간 | 프로젝트 | 작업과 결과 |
+| --- | --- | --- |
+| 10월 19~21일 | 관련 비전 | [객체 검출 학습 설정과 후처리 비교](docs/related-work.md) |
+| 10월 23일 | XLEROBOT | [실물 리더 두 대와 가상 양팔 연결](XLEROBOT/01-simulation-teleoperation.md). 좌우 매핑과 손목 회전 방향 점검 |
+| 11월 | LEKIWI | [연결과 카메라 점검](LEKIWI/01-connection-navigation.md), [ACT·SmolVLA·검출 모델 실험](LEKIWI/03-learning-vision.md) |
+| 11월 18~19일 | LEKIWI | [랙 작업의 단계별 자세 기록과 재생](LEKIWI/02-rack-rulebase.md) |
+| 11월 27일 | LEKIWI | [마커 쌍과 기준 영상 비교](https://github.com/boinlee/LEKIWI/blob/main/control/station_reference.py). 인식 시험과 차체 이동 시험 구분 |
+
+## 2026년 12월
+
+| 기간 | 프로젝트 | 작업과 결과 |
+| --- | --- | --- |
+| 6~9일 | 관련 비전 | [계절 변환과 깊이 기반 영상 표현](docs/related-work.md) |
+| 8~9일 | LEKIWI | [Point-to-Tidy](LINKS.md#point-to-tidy)에서 손짓과 음성으로 물체 선택 |
+| 8~9일 | XLEROBOT | [양팔과 베이스의 독립 보드 구성](XLEROBOT/02-hardware-integration.md), [리더 상대 추종](XLEROBOT/experiments.md) |
+| 10일 | XLEROBOT | [손목 응답 확인과 시연 수집 준비](XLEROBOT/03-act-control-center.md) |
+| 17일 | XLEROBOT | [네 가지 작업의 개별 실물 시험](XLEROBOT/04-validation-demo.md)과 종료 시 토크 해제 점검 |
+| 18일 | XLEROBOT | [마스크·물체별 슬롯·선택 대상 입력 비교](XLEROBOT/06-models.md) |
+| 12월 | LEKIWI | [선반 작업과 주행의 검증 범위 정리](LEKIWI/05-field-tests.md), [좌표 추적 실험 비교](LEKIWI/experiments.md) |
+| 12월 | XLEROBOT | [다른 환경에서 확인할 모델 입력과 안전 점검 정리](XLEROBOT/05-portability-updates.md) |
+| 20일 | 공통 | [물류 영상 6개 장면](LEKIWI/README.md#영상-구간표)과 [카페 영상 9개 장면](XLEROBOT/README.md#영상-구간표) 정리 |
+| 21일 | 공통 | 두 저장소에 실물 제어·학습·시뮬레이션 코드를 분리하고 [오프라인 검사](docs/evidence.md) 수행 |
+
+**프로젝트별 이력** · [LEKIWI](https://github.com/boinlee/LEKIWI/blob/main/TIMELINE.md) · [XLEROBOT](https://github.com/boinlee/XLEROBOT/blob/main/TIMELINE.md)
