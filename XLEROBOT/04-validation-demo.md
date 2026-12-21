@@ -1,37 +1,12 @@
 # 실물 시험·통합 시연의 검증 범위
 
-[XLEROBOT 목록](README.md)
+[**XLEROBOT에서 이 문서 열기**](https://github.com/boinlee/XLEROBOT/blob/main/docs/04-validation-demo.md)
 
-## 2026-12-17 실물 시험
+프로젝트 기록을 [XLEROBOT 독립 저장소](https://github.com/boinlee/XLEROBOT)로 옮겼습니다. 아래에서 주제별 자료를 바로 볼 수 있습니다.
 
-| 작업 | 실행 확인 | 물체 처리 결과 |
-| --- | --- | --- |
-| 분리수거 | 실행·종료 및 양팔 토크 OFF 확인. 종료 확인 누락 시험은 별도 모터 상태 확인 후 복구 | 사용자가 집기 성공률 약 70%로 관찰했으나 시도 횟수 미기록. 최종 배치는 로그로 판정 불가 |
-| 행주 집기 | 실행 후 종료, 별도 시험은 수동 정지 | 최종 파지 성공 자동 판정 없음 |
-| 행주 내려놓기 | 오른팔 ACT로 17초 시험 2회, 종료 후 토크 OFF | 행주대 위 최종 배치는 로그로 판정 불가 |
-| 얼룩 닦기 | 첫 시험은 시간 만료, 재시험 후 기본 자세 복귀와 토크 OFF | 마지막 시험에서 3.001초 연속 얼룩 미검출 |
+- [전체 작업 이력](https://github.com/boinlee/XLEROBOT/blob/main/TIMELINE.md)
+- [코드·영상과 장면별 시작 시각](https://github.com/boinlee/XLEROBOT/blob/main/LINKS.md)
+- [시뮬레이션 코드와 동작 데이터](https://github.com/boinlee/XLEROBOT/tree/main/simulation)
+- [시험 결과](https://github.com/boinlee/XLEROBOT/tree/main/results)
 
-얼룩 닦기 복귀 최대 실측 오차는 정규화 관절 단위 1.0이었습니다. 카메라에서 얼룩이 검출되지 않은 결과를 모든 조건의 청소 성공률로 일반화하지 않습니다.
-
-USB 보드 재인식, 모터 응답, 팔꿈치 저장 범위 확인을 거쳐 재시험했습니다. 종료 당시 제어센터 대기와 양팔 토크 OFF가 기록됐습니다.
-
-## 통합 시연
-
-1. 위치1로 이동 → ArUco 정렬 → 행주 집기.
-2. 위치 재추정 → 위치2로 이동 → 정렬 → 얼룩 닦기.
-3. 15cm 후진 → 위치1 이동 → 정렬 → 행주 내려놓기.
-4. 15cm 후진 → 위치3 이동 → 정렬 → 분리수거.
-5. 15cm 후진 → 초기 위치 복귀.
-
-로봇에 통합 모드를 적용하고 **17단계 모의 실행을 검증**했습니다. 각 구간 승인과 결과·팔 자세 확인을 포함합니다. 해당 변경 후 실제 로봇의 전체 연속 시연은 아직 수행하지 않았습니다.
-
-물류 블록 흐름에서도 파지 자세·토크 확인 후 들기 동작을 중복 재생하지 않고 주행부터 재개하는 기능을 보완했습니다. 변경 시 실제 주행은 시작하지 않았습니다.
-
-## 코드·영상
-
-- 통합 제어센터의 공개 코드 링크: 미확인.
-- [관련 XLeRobot 외부 원본](https://github.com/Vector-Wangel/XLeRobot).
-- [9단계 전체 시나리오 애니메이션](https://drive.google.com/file/d/1WkwRq0QLvZG1RTKJBfCMkkJisjQOA_9_/view).
-- [관절 로그 참고 재생·작업별 애니메이션 ZIP](https://drive.google.com/file/d/1xHW5EbShCA7xhlTg9hFpQZj38LytEG7b/view).
-
-공개 링크로 확인한 영상은 애니메이션 또는 로그 기반 참고 재생입니다. 원본 카메라 실기 영상과 구분하며, 통합 시연 성공 영상으로 표시하지 않습니다.
+[전체 프로젝트 목차](../README.md)

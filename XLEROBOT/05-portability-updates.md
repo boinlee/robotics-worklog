@@ -1,34 +1,12 @@
 # 실행 환경 이관·2026-12-21 Ubuntu 적용
 
-[XLEROBOT 목록](README.md)
+[**XLEROBOT에서 이 문서 열기**](https://github.com/boinlee/XLEROBOT/blob/main/docs/05-portability-updates.md)
 
-## 12월 20일 이관
+프로젝트 기록을 [XLEROBOT 독립 저장소](https://github.com/boinlee/XLEROBOT)로 옮겼습니다. 아래에서 주제별 자료를 바로 볼 수 있습니다.
 
-- Windows·Ubuntu용 런타임, 모델, 전처리·정규화, 환경 설치·복원 안내 구성.
-- 14개 ZIP 묶음·54개 파일, 약 4.18GB 업로드와 크기·해시 확인.
-- 분할 파일 재조합 도구와 상대경로 추출 구조 검증.
-- 실제 5개 체크포인트를 로드하고 기록 데이터 한 프레임에서 유한한 100×12 관절 청크 출력 확인.
-- table_clearing 전용 이관본은 40에피소드·20,000스텝, TOP 카메라, 90초·hold-tray 2초 설정과 CPU·GPU 추론 검사 포함.
+- [전체 작업 이력](https://github.com/boinlee/XLEROBOT/blob/main/TIMELINE.md)
+- [코드·영상과 장면별 시작 시각](https://github.com/boinlee/XLEROBOT/blob/main/LINKS.md)
+- [시뮬레이션 코드와 동작 데이터](https://github.com/boinlee/XLEROBOT/tree/main/simulation)
+- [시험 결과](https://github.com/boinlee/XLEROBOT/tree/main/results)
 
-단일 프레임 출력 오차는 실제 성공률이나 모델 순위가 아닙니다. 대상 Windows/WSL 장비의 실물 연결·연속 동작과 추가 학습 재개는 검증하지 않았습니다.
-
-## 12월 21일 Ubuntu 적용
-
-- 배포 코드·체크포인트의 제공 해시를 대조하고 기본 네 작업을 새 실행기로 연결.
-- 기본 분리수거는 전체 트레이 특징 사용, 90초, 트레이 경계 유지 최대 2초, 오른집게 닫힘 속도 상한 적용.
-- 이전 쓰레기→컵→접시 강제 순서는 새 기본 경로에서 사용하지 않음.
-- 실험용 mask_only·instance_slots·target_conditioned는 기존 실행기 유지.
-- 행주 집기에서 왼집게 첫 재개방을 0.5초 지연.
-- 내려놓기는 행주·작업대·관절 안정·개방 요청을 확인하고 17초 내 조건 미충족 시 오류 종료.
-
-서버 재시작 후 대기 상태와 기본 4개·실험 3개 작업 응답을 확인했습니다. 자동 시험 **7건 통과**. 저장 영상·실제 가중치 GPU 검사에서 기본 16회 중 15회와 실험 3회가 유한한 출력을 냈습니다. 나머지 기본 1회는 얼룩·행주 동시 검출 시작 조건 불충족으로 차단됐습니다.
-
-당시 로봇이 연결되지 않아 새 실행기의 실물 파지·토크 상태·90초 연속 동작은 검증하지 않았습니다.
-
-## 코드·자료
-
-- [Windows 이관 코드·모델·학습 자료 — 접근 권한 필요](https://drive.google.com/drive/folders/1CqcDDheeBGJzoi_p_sIAt6BLD-Y3oEmO)
-- [table_clearing 추론 이관본 — 접근 권한 필요](https://drive.google.com/drive/folders/1xgR2CgrpcsZzCLfDr-C5baHeK8lDCu2t)
-- [공개 시뮬레이션 코드·씬 패키지](https://drive.google.com/file/d/1PREriJq9SabPg99nZ_qn19AwPmGO5p1Q/view)
-
-비공개 이관 폴더의 공유 권한은 변경하지 않았습니다. 최신 Ubuntu 로컬 패치 자체의 공개 URL은 확인되지 않았습니다.
+[전체 프로젝트 목차](../README.md)

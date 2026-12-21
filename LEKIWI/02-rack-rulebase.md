@@ -1,35 +1,12 @@
 # 랙 적재 룰베이스·저장 자세 앱·ArUco
 
-[LEKIWI 목록](README.md)
+[**LEKIWI에서 이 문서 열기**](https://github.com/boinlee/LEKIWI/blob/main/docs/02-rack-rulebase.md)
 
-## 동작·티칭 앱
+프로젝트 기록을 [LEKIWI 독립 저장소](https://github.com/boinlee/LEKIWI)로 옮겼습니다. 아래에서 주제별 자료를 바로 볼 수 있습니다.
 
-- 우측 랙 1·2·3층 접근, 집기·들기·놓기·복귀 자세와 순서 정리.
-- 자세별 관절값 편집·저장·복원, 현재 자세 캡처 구현.
-- 단계 삽입·복제·삭제·순서 변경과 층별 데이터 분리.
-- 저장 전 백업, 원자적 파일 교체, 이전 자세 복원 기능.
-- SSH 연결·재연결 및 상태 확인, 보정값 비교 구현.
-- 보정 불일치·상태 지연·추종 오차와 다른 제어 세션에 대한 재생 차단.
+- [전체 작업 이력](https://github.com/boinlee/LEKIWI/blob/main/TIMELINE.md)
+- [코드·영상과 장면별 시작 시각](https://github.com/boinlee/LEKIWI/blob/main/LINKS.md)
+- [시뮬레이션 코드와 동작 데이터](https://github.com/boinlee/LEKIWI/tree/main/simulation)
+- [시험 결과](https://github.com/boinlee/LEKIWI/tree/main/results)
 
-## 실물 실행 근거
-
-2026-11-26 기록에서 **3층 전체 10단계를 7도/초로 1회 실행**해 모두 도착했습니다. 단계 도착 시 최대 관절 오차의 최댓값은 **2.55도**였습니다. 이는 경로 전체 최대 오차, 말단 위치 오차 또는 하중 적재 성공률이 아닙니다.
-
-2026-11-27에는 기준 보정과 실측 오프셋·최소·최대값 **18개가 일치**했습니다. 새 편집·인식 기능은 모의 관절값 및 실제 영상·상태 읽기로 확인했으며, 해당 변경 검증에서 차체·팔 이동을 새로 수행하지 않았습니다.
-
-## ArUco·거리 기준
-
-- RACK 마커 2·3, HOME 마커 0·1 인식과 영상 최신성 표시.
-- 양쪽 마커가 새 영상에서 보일 때 완료 표시, 지연·영상 끊김 시 해제.
-- 실제 전면 영상 연결→중지→재연결과 합성 마커 검출 확인.
-- 현장 기준: 마커 검은 사각형 한 변 20mm, 두 마커 중심 간격 16.5cm, 카메라 앞면~마커 약 24cm.
-- 추정 거리 약 27.2cm와 현장 거리의 차이를 기록하고 자동 이동 검증 완료로 표시하지 않았습니다.
-
-남은 작업은 카메라 거리 추정 검증, 정렬 제어와 중단 경로 통합, 저속 차체 정렬, 정렬 완료 후 층별 팔 순서 연결입니다. 1·2층 실물 적재와 새 ArUco 자동 정렬을 모두 완료했다는 근거는 없습니다.
-
-## 코드·영상
-
-- 룰베이스 앱은 `teach_app.py`, `teaching_windows.py`, `remote_robot.py`, `remote_worker.py`, `calibration_guard.py`, `aruco_monitor.py`, `station_reference.py`로 구성됐습니다. 로컬 수정본 공개 URL은 미확인입니다.
-- [공개 교육 코드의 ArUco·Nav2 자료](https://github.com/roboseasy-members/Logistics-Automation-Hyundai)는 관련 참고 코드이며 이 앱 전체 수정본은 아닙니다.
-- [단층 랙 적재 시뮬레이션](https://drive.google.com/file/d/1kcQWf-_HEkCNpVWINOlIS3XsZzBLTjvk/view), [작업별·관절 참고 영상 ZIP](https://drive.google.com/file/d/1xHW5EbShCA7xhlTg9hFpQZj38LytEG7b/view).
-- 11월 26일의 3층 실물 시험과 최신 단층 랙 애니메이션은 서로 다른 기록입니다.
+[전체 프로젝트 목차](../README.md)
