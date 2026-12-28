@@ -26,5 +26,7 @@
 | 12월 | XLEROBOT | [다른 환경에서 확인할 모델 입력과 안전 점검 정리](XLEROBOT/05-portability-updates.md) |
 | 20일 | 공통 | [물류 영상 6개 장면](LEKIWI/README.md#영상-구간표)과 [카페 영상 9개 장면](XLEROBOT/README.md#영상-구간표) 정리 |
 | 21일 | 공통 | 두 저장소에 실물 제어·학습·시뮬레이션 코드를 분리하고 [오프라인 검사](docs/evidence.md) 수행 |
+| 21일 | XLEROBOT | [행주 집기부터 내려놓기까지 주행과 이어서 실물 시연](XLEROBOT/04-validation-demo.md) |
+| 22일 | 공통 | 최종 시연 영상 정리 · [XLEROBOT 4분 34초](https://youtu.be/aKuPSh5MUjs) · [LEKIWI 1분 54초](https://youtu.be/1-u5_gQ1Dp0) |
 
 **프로젝트별 이력** · [LEKIWI](https://github.com/boinlee/LEKIWI/blob/main/TIMELINE.md) · [XLEROBOT](https://github.com/boinlee/XLEROBOT/blob/main/TIMELINE.md)

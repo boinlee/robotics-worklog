@@ -32,8 +32,8 @@
 
 ## 결과를 읽는 기준
 
-- **LEKIWI**는 팔 자세 재생과 마커 인식을 개별 시험했습니다. 주행부터 적재까지 이어지는 실물 동작은 추가 검증이 필요합니다.
-- **XLEROBOT**은 네 가지 양팔 작업을 개별 시험했습니다. 이동과 팔 작업을 결합한 흐름은 모의 실행으로 확인했습니다.
+- **LEKIWI**는 Nav2 주행, 3층 적재 동작, 휴대폰 수동 제어 적재를 각각 실물로 시험했습니다([영상](https://youtu.be/1-u5_gQ1Dp0)). 자율주행부터 적재까지 한 번에 이어지는 동작은 추가 검증이 필요합니다.
+- **XLEROBOT**은 네 가지 양팔 작업을 실물로 시연했습니다([영상](https://youtu.be/aKuPSh5MUjs)). 행주 집기부터 내려놓기까지는 Nav2 주행과 이어서, 작업대 정리는 다른 날 촬영했습니다. 9단계 전체의 반복 성공률은 측정 전입니다.
 - 공개 코드는 개인 장비의 설정과 보정값, 원본 학습 데이터, 가중치를 별도로 준비해야 합니다. [장비 없이 확인할 수 있는 항목](docs/evidence.md)을 먼저 살펴보세요.
 
-2026년 12월 21일 기준 · [LEKIWI 이력](https://github.com/boinlee/LEKIWI/blob/main/TIMELINE.md) · [XLEROBOT 이력](https://github.com/boinlee/XLEROBOT/blob/main/TIMELINE.md)
+2026년 12월 28일 기준 · [LEKIWI 이력](https://github.com/boinlee/LEKIWI/blob/main/TIMELINE.md) · [XLEROBOT 이력](https://github.com/boinlee/XLEROBOT/blob/main/TIMELINE.md)
