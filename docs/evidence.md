@@ -30,8 +30,8 @@ python3 simulation/check_motion.py
 
 | 자료 | 확인할 수 있는 것 | 추가 검증이 필요한 것 |
 | --- | --- | --- |
-| [LEKIWI 실물 기록](https://github.com/boinlee/LEKIWI/blob/main/docs/05-field-tests.md) | 자세 재생과 마커 인식 | 하중을 유지하며 주행하고 선반에 안착하는 전체 과정 |
-| [XLEROBOT 실물 기록](https://github.com/boinlee/XLEROBOT/blob/main/docs/04-validation-demo.md) | 네 가지 개별 양팔 작업 | 이동과 팔 작업을 연결한 연속 동작 |
+| [LEKIWI 실물 기록](https://github.com/boinlee/LEKIWI/blob/main/docs/05-field-tests.md) | Nav2 주행, 3층 적재 동작, 휴대폰 수동 제어 적재, 마커 인식 | 자율주행부터 선반 안착까지 이어지는 전체 과정 |
+| [XLEROBOT 실물 기록](https://github.com/boinlee/XLEROBOT/blob/main/docs/04-validation-demo.md) | 네 가지 양팔 작업, 행주 작업과 주행을 이은 연속 동작 | 9단계 전체의 연속 동작과 반복 성공률 |
 | [단일 팔 좌표 실험](https://github.com/boinlee/LEKIWI/blob/main/docs/experiments.md) · [양팔 입력 비교](https://github.com/boinlee/XLEROBOT/blob/main/docs/06-models.md) | 기록된 관측에 대한 모델의 출력과 입력 구성 | 실제 환경에서의 반복 성공률 |
 
 실제 구동 전에는 [LEKIWI 설정](https://github.com/boinlee/LEKIWI/blob/main/control/README.md) 또는 [XLEROBOT 설정](https://github.com/boinlee/XLEROBOT/blob/main/control/README.md)에 따라 로봇의 관절 단위, 보정, 이동 범위와 비상정지 수단을 확인하세요. 공개용으로 수정한 제어 코드는 실물에서 다시 검증하지 않았습니다.
