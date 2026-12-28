@@ -2,7 +2,7 @@
 
 [전체 목록](../README.md) · [GitHub 저장소](https://github.com/boinlee/LEKIWI) · [개발 이력](https://github.com/boinlee/LEKIWI/blob/main/TIMELINE.md) · [전체 영상](https://drive.google.com/file/d/1kcQWf-_HEkCNpVWINOlIS3XsZzBLTjvk/view)
 
-박스를 담은 트레이를 한 팔로 들어 랙에 놓습니다. 팔 자세 재생과 마커 인식은 개별 실물 시험을 진행했고 주행부터 적재까지의 연속 실물 검증은 남아 있습니다.
+박스를 담은 트레이를 한 팔로 들어 랙에 놓습니다. Nav2 주행, 3층 적재 동작, 휴대폰 수동 제어 적재를 각각 실물로 시험했고 자율주행부터 적재까지의 연속 실물 검증은 남아 있습니다. [휴대폰 앱 시연 영상 · 1분 54초](https://youtu.be/1-u5_gQ1Dp0)
 
 [실물 제어](https://github.com/boinlee/LEKIWI/tree/main/control) · [학습](https://github.com/boinlee/LEKIWI/tree/main/training) · [시뮬레이션](https://github.com/boinlee/LEKIWI/tree/main/simulation) · [검증 자료](https://github.com/boinlee/LEKIWI/tree/main/results)
 
