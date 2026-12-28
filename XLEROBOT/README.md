@@ -2,7 +2,7 @@
 
 [전체 목록](../README.md) · [GitHub 저장소](https://github.com/boinlee/XLEROBOT) · [개발 이력](https://github.com/boinlee/XLEROBOT/blob/main/TIMELINE.md) · [전체 영상](https://drive.google.com/file/d/1WkwRq0QLvZG1RTKJBfCMkkJisjQOA_9_/view)
 
-행주 집기, 얼룩 닦기, 행주 내려놓기, 분리수거를 각각 실물로 시험했습니다. 이동까지 포함한 전체 흐름은 모의 실행으로 확인했습니다.
+행주 집기, 얼룩 닦기, 행주 내려놓기, 분리수거를 실물로 시연했습니다. 행주 집기부터 내려놓기까지는 Nav2 주행과 이어서, 작업대 정리는 다른 날 촬영했습니다. [실물 시연 영상 · 4분 34초](https://youtu.be/aKuPSh5MUjs)
 
 [실물 제어](https://github.com/boinlee/XLEROBOT/tree/main/control) · [학습](https://github.com/boinlee/XLEROBOT/tree/main/training) · [시뮬레이션](https://github.com/boinlee/XLEROBOT/tree/main/simulation) · [검증 자료](https://github.com/boinlee/XLEROBOT/tree/main/results)
 
